@@ -50,3 +50,13 @@ templates = ["skin_academic/index.html"]
 models    = []
 hooks     = []
 routes    = false
+
+[tool.splent.contract.frontend]
+entries  = ["fonts"]
+peers    = {}
+shell    = {}
+provides = {}
+consumes = {}
+csp      = {}
+bundled  = { "@fontsource/oswald" = "5.3.0 OFL-1.1", "@fontsource/roboto" = "5.3.0 OFL-1.1", "@fontsource/roboto-slab" = "5.3.0 Apache-2.0", "webpack" = "5.112.2 MIT" }
+manifest_sha256 = "59ef7b5152df6eed4c62e8b5d1daabe4abf786e6c8b5fd2c991f11852f906db1"

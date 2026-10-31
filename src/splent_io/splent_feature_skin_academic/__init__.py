@@ -18,7 +18,9 @@ ACADEMIC_TOKENS = {
     "font_body": "'Roboto', system-ui, sans-serif",
     "font_heading": "'Roboto Slab', Georgia, serif",
     "font_display": "'Oswald', system-ui, sans-serif",
-    "font_url": "https://fonts.googleapis.com/css2?family=Roboto+Slab:wght@400;500;700&family=Roboto:wght@400;500;700&family=Oswald:wght@400;500;600&display=swap",
+    # Served by the skin itself, its build's "fonts" entry (frontend/), not
+    # by Google Fonts: the theme draws it with feature_style.
+    "font_url": "skin_academic:fonts",
 }
 
 
