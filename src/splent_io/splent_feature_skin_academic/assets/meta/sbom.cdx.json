@@ -1,0 +1,114 @@
+{
+  "bomFormat": "CycloneDX",
+  "specVersion": "1.5",
+  "serialNumber": "urn:uuid:7e8e9833-5264-4708-9284-ebfa4d6885bb",
+  "version": 1,
+  "metadata": {
+    "timestamp": "2026-11-08T11:35:00+00:00",
+    "tools": {
+      "components": [
+        {
+          "type": "application",
+          "name": "splent_cli",
+          "version": "1.60.2"
+        }
+      ]
+    },
+    "component": {
+      "type": "library",
+      "bom-ref": "pkg:pypi/splent_feature_skin_academic@0.4.0",
+      "name": "splent_feature_skin_academic",
+      "version": "0.4.0",
+      "purl": "pkg:pypi/splent_feature_skin_academic@0.4.0",
+      "licenses": [
+        {
+          "license": {
+            "id": "LGPL-3.0-or-later"
+          }
+        }
+      ]
+    }
+  },
+  "components": [
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40fontsource/oswald@5.3.0",
+      "name": "@fontsource/oswald",
+      "version": "5.3.0",
+      "purl": "pkg:npm/%40fontsource/oswald@5.3.0",
+      "licenses": [
+        {
+          "license": {
+            "id": "OFL-1.1"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "splent:origin",
+          "value": "feature"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40fontsource/roboto@5.3.0",
+      "name": "@fontsource/roboto",
+      "version": "5.3.0",
+      "purl": "pkg:npm/%40fontsource/roboto@5.3.0",
+      "licenses": [
+        {
+          "license": {
+            "id": "OFL-1.1"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "splent:origin",
+          "value": "feature"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40fontsource/roboto-slab@5.3.0",
+      "name": "@fontsource/roboto-slab",
+      "version": "5.3.0",
+      "purl": "pkg:npm/%40fontsource/roboto-slab@5.3.0",
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "splent:origin",
+          "value": "feature"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/webpack@5.112.2",
+      "name": "webpack",
+      "version": "5.112.2",
+      "purl": "pkg:npm/webpack@5.112.2",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "splent:origin",
+          "value": "toolchain"
+        }
+      ]
+    }
+  ]
+}
